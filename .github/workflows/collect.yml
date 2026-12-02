@@ -10,10 +10,9 @@ name: collect
 # Permissions: Contents read/write. Required variable: IV_DATA_REPO = owner/name.
 
 on:
-  schedule:
-    # 22:17 UTC Mon-Fri = 18:17 ET in summer, 17:17 ET in winter: always after the 16:00 ET close.
-    # Odd minute avoids the top-of-hour cron congestion that delays GitHub schedules.
-    - cron: "17 22 * * 1-5"
+  # Project dormant since 2026-12-02: nightly schedule removed. Restore with:
+  # schedule:
+  #   - cron: "17 22 * * 1-5"
   workflow_dispatch:
     inputs:
       symbols:
